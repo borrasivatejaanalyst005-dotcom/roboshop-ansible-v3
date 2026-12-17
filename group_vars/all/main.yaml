@@ -10,16 +10,24 @@
 # rabbitmq_password: "{{ vault_rabbitmq_password }}"
 # shipping_db_user: "{{ vault_shipping_db_user }}"
 # shipping_db_password: "{{ vault_shipping_db_password }}"
+mysql_root_password: RoboShop@1
+rabbitmq_user: roboshop
+rabbitmq_password: roboshop123
+shipping_db_user: shipping
+shipping_db_password: RoboShop@1
 
-
-mongodb_host: mongodb.teja97s.store
-redis_host: redis.teja97s.store
-mysql_host: mysql.teja97s.store
-rabbitmq_host: rabbitmq.teja97s.store
-user_host: user.teja97s.store
-cart_host: cart.teja97s.store
-shipping_host: shipping.teja97s.store
-payment_host: payment.teja97s.store
-
-# ansible_user: ec2-user
-# ansible_password: DevOps321
+domain: teja97s.store
+mongodb_host: mongodb-{{ env }}.teja97s.store
+redis_host: redis-{{ env }}.teja97s.store
+mysql_host: mysql-{{ env }}.teja97s.store
+rabbitmq_host: rabbitmq-{{ env }}.teja97s.store
+catalogue_host: catalogue.backend-alb-{{ env }}.teja97s.store
+user_host: user.backend-alb-{{ env }}.teja97s.store
+cart_host: cart.backend-alb-{{ env }}.teja97s.store
+shipping_host: shipping.backend-alb-{{ env }}.teja97s.store
+payment_host: payment.backend-alb-{{ env }}.teja97s.store
+# catalogue_host: catalogue-{{ env }}.teja97s.store
+# user_host: user-{{ env }}.teja97s.store
+# cart_host: cart-{{ env }}.teja97s.store
+# shipping_host: shipping-{{ env }}.teja97s.store
+# payment_host: payment-{{ env }}.teja97s.store
